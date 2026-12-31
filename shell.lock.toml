@@ -1,0 +1,11 @@
+background = "#25282b"
+background-alpha = 1.0
+text = "#d7dee3"
+placeholder = "#8a8f94"
+text-error = "#fbccc8"
+border = "#d7dee3"
+border-active = "#d7dee3"
+border-error = "#fbccc8"
+border-alpha = 1.0
+selection = "#d7dee3"
+selection-alpha = 1.0
